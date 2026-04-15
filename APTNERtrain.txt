@@ -512,7 +512,7 @@ has O
 been O
 associated O
 with O
-OilRig S-APT/APT34 S-APT
+OilRig S-APT
 . O
 
 Our O
@@ -522,7 +522,7 @@ about O
 analyzing O
 malware O
 with O
-DNS PROT
+DNS S-PROT
 tunneling O
 capabilities O
 focuses O
@@ -701,7 +701,7 @@ by O
 Glimpse S-MAL
 to O
 perform O
-DNS PROT
+DNS S-PROT
 communications O
 are O
 determined O
@@ -772,7 +772,7 @@ query
 
 The O
 first O
-DNS PROT
+DNS S-PROT
 query O
 by O
 Glimpse S-MAL
@@ -1633,7 +1633,7 @@ build O
 and O
 send O
 the O
-DNS PROT
+DNS S-PROT
 query O
 packet O
 is O
@@ -1697,7 +1697,7 @@ to O
 propagate O
 the O
 native O
-DNS PROT
+DNS S-PROT
 architecture
 . O
 
@@ -1725,7 +1725,7 @@ building O
 and O
 transmitting O
 the O
-DNS PROT
+DNS S-PROT
 query, O
 the O
 [System.Net.Dns]::GetHostAddresses O
@@ -1744,7 +1744,7 @@ will O
 traverse O
 the O
 native O
-DNS PROT
+DNS S-PROT
 architecture O
 as O
 opposed O
@@ -2071,7 +2071,7 @@ to O
 use O
 an O
 alternate O
-DNS PROT
+DNS S-PROT
 resource O
 record O
 type O
@@ -2086,7 +2086,7 @@ A O
 resource O
 records O
 for O
-DNS PROT
+DNS S-PROT
 queries
 . O
 
@@ -2130,7 +2130,7 @@ to O
 manually O
 craft O
 the O
-DNS PROT
+DNS S-PROT
 queries O
 and O
 communicate O
@@ -2144,7 +2144,7 @@ to O
 using O
 existing O
 .NET S-FILE
-DNS PROT
+DNS S-PROT
 libraries
 . O
 
@@ -8273,7 +8273,7 @@ WinRar S-TOOL
 7Zip S-TOOL
 , O
 and O
-unzIP S-TOOL S-TOOL
+unzIP S-TOOL
 that O
 is O
 built O
@@ -8301,7 +8301,7 @@ only O
 WinZip S-TOOL
 and O
 Windows’ O
-unzIP S-TOOL S-TOOL
+unzIP S-TOOL
 were O
 not O
 able O
@@ -8356,7 +8356,7 @@ and O
 and O
 the O
 built-in O
-unzIP S-TOOL S-TOOL
+unzIP S-TOOL
 tool O
 in O
 Windows S-OS
@@ -10333,105 +10333,124 @@ SniffPass S-MAL
 
 APT33 S-APT
 : O
-5798aefb07e12a942672a60c2be101dc26b01485616713e8be1f68b321747f2f S-SHA2	Notestuk/TURNEDUP S-MAL
+5798aefb07e12a942672a60c2be101dc26b01485616713e8be1f68b321747f2f S-SHA2
+Notestuk/TURNEDUP S-MAL
 . O
 
 APT33 S-APT
 : O
-a67461a0c14fc1528ad83b9bd874f53b7616cfed99656442fb4d9cdd7d09e449 S-SHA2	AutoIt B-MAL
+a67461a0c14fc1528ad83b9bd874f53b7616cfed99656442fb4d9cdd7d09e449 S-SHA2
+AutoIt B-MAL
 backdoor E-MAL
 . O
 
 APT33 S-APT
 : O
-f2943f5e45befa52fb12748ca7171d30096e1d4fc3c365561497c618341299d5 S-SHA2	Gpppassword S-MAL
+f2943f5e45befa52fb12748ca7171d30096e1d4fc3c365561497c618341299d5 S-SHA2
+Gpppassword S-MAL
 . O
 
 APT33 S-APT
 : O
-87e2cf4aa266212aa8cf1b1c98ae905c7bac40a6fc21b8e821ffe88cf9234586 S-SHA2	LaZagne S-MAL
+87e2cf4aa266212aa8cf1b1c98ae905c7bac40a6fc21b8e821ffe88cf9234586 S-SHA2
+LaZagne S-MAL
 . O
 
 APT33 S-APT
 : O
-709df1bbd0a5b15e8f205b2854204e8caf63f78203e3b595e0e66c918ec23951 S-SHA2	LaZagne S-MAL
+709df1bbd0a5b15e8f205b2854204e8caf63f78203e3b595e0e66c918ec23951 S-SHA2
+LaZagne S-MAL
 . O
 
 APT33 S-APT
 : O
-a23c182349f17398076360b2cb72e81e5e23589351d3a6af59a27e1d552e1ec0 S-SHA2	Quasar B-MAL
+a23c182349f17398076360b2cb72e81e5e23589351d3a6af59a27e1d552e1ec0 S-SHA2
+Quasar B-MAL
 RAT E-MAL
 . O
 
 APT33 S-APT
 : O
-0b3610524ff6f67c59281dbf4a24a6e8753b965c15742c8a98c11ad9171e783d S-SHA2	Quasar B-MAL
+0b3610524ff6f67c59281dbf4a24a6e8753b965c15742c8a98c11ad9171e783d S-SHA2
+Quasar B-MAL
 RAT E-MAL
 . O
 
 APT33 S-APT
 : O
-d5262f1bc42d7d5d0ebedadd8ab90a88d562c7a90ff9b0aed1b3992ec073e2b0 S-SHA2	Quasar B-MAL
+d5262f1bc42d7d5d0ebedadd8ab90a88d562c7a90ff9b0aed1b3992ec073e2b0 S-SHA2
+Quasar B-MAL
 RAT E-MAL
 . O
 
 APT33 S-APT
 : O
-ae1d75a5f87421953372e79c081e4b0a929f65841ed5ea0d380b6289e4a6b565 S-SHA2	Remcos S-MAL
+ae1d75a5f87421953372e79c081e4b0a929f65841ed5ea0d380b6289e4a6b565 S-SHA2
+Remcos S-MAL
 . O
 
 APT33 S-APT
 : O
-e999fdd6a0f5f8d1ca08cf2aef47f5ddc0ee75879c6f2c1ee23bc31fb0f26c70 S-SHA2	Remcos S-MAL
+e999fdd6a0f5f8d1ca08cf2aef47f5ddc0ee75879c6f2c1ee23bc31fb0f26c70 S-SHA2
+Remcos S-MAL
 . O
 
 APT33 S-APT
 : O
-018360b869d8080cf5bcca1a09eb8251558378eb6479d8d89b8c80a8e2fa328c S-SHA2	Remcos S-MAL
+018360b869d8080cf5bcca1a09eb8251558378eb6479d8d89b8c80a8e2fa328c S-SHA2
+Remcos S-MAL
 . O
 
 APT33 S-APT
 : O
-367e78852134ef488ecf6862e71f70a3b10653e642bda3df00dd012c4e130330 S-SHA2	Remcos S-MAL
+367e78852134ef488ecf6862e71f70a3b10653e642bda3df00dd012c4e130330 S-SHA2
+Remcos S-MAL
 . O
 
 APT33 S-APT
 : O
-ea5295868a6aef6aac9e117ef128e9de107817cc69e75f0b20648940724880f3 S-SHA2	Remcos S-MAL
+ea5295868a6aef6aac9e117ef128e9de107817cc69e75f0b20648940724880f3 S-SHA2
+Remcos S-MAL
 . O
 
 APT33 S-APT
 : O
-6401abe9b6e90411dc48ffc863c40c9d9b073590a8014fe1b0e6c2ecab2f7e18 S-SHA2	SniffPass S-MAL
+6401abe9b6e90411dc48ffc863c40c9d9b073590a8014fe1b0e6c2ecab2f7e18 S-SHA2
+SniffPass S-MAL
 . O
 
 APT33 S-APT
 : O
-bf9c589de55f7496ff14187b1b5e068bd104396c23418a18954db61450d21bab S-SHA2	DarkComet S-MAL
+bf9c589de55f7496ff14187b1b5e068bd104396c23418a18954db61450d21bab S-SHA2
+DarkComet S-MAL
 . O
 
 APT33 S-APT
 : O
-af41e9e058e0a5656f457ad4425a299481916b6cf5e443091c7a6b15ea5b3db3 S-SHA2	DarkComet S-MAL
+af41e9e058e0a5656f457ad4425a299481916b6cf5e443091c7a6b15ea5b3db3 S-SHA2
+DarkComet S-MAL
 . O
 
 APT33 S-APT
 : O
-c7a2559f0e134cafbfc27781acc51217127a7739c67c40135be44f23b3f9d77b S-SHA2	AutoIt B-MAL
+c7a2559f0e134cafbfc27781acc51217127a7739c67c40135be44f23b3f9d77b S-SHA2
+AutoIt B-MAL
 FTP E-MAL
 tool O
 . O
 
 APT33 S-APT
 : O
-99c1228d15e9a7693d67c4cb173eaec61bdb3e3efdd41ee38b941e733c7104f8 S-SHA2	.NET B-MAL
+99c1228d15e9a7693d67c4cb173eaec61bdb3e3efdd41ee38b941e733c7104f8 S-SHA2
+.NET B-MAL
 FTP E-MAL
 tool O
 . O
 
 APT33 S-APT
 : O
-94526e2d1aca581121bd79a699a3bf5e4d91a4f285c8ef5ab2ab6e9e44783997 S-SHA2	PowerShell B-MAL
+94526e2d1aca581121bd79a699a3bf5e4d91a4f285c8ef5ab2ab6e9e44783997 S-SHA2
+PowerShell B-MAL
 downloader E-MAL
 ( O
 registry.ps1 S-MAL
@@ -10440,7 +10459,8 @@ registry.ps1 S-MAL
 
 APT33 S-APT
 : O
-dedfbc8acf1c7b49fb30af35eda5e23d3f7a202585a5efe82ea7c2a785a95f40 S-SHA2	POSHC2 B-MAL
+dedfbc8acf1c7b49fb30af35eda5e23d3f7a202585a5efe82ea7c2a785a95f40 S-SHA2
+POSHC2 B-MAL
 backdoor E-MAL
 . O
 
@@ -11569,7 +11589,7 @@ resolve O
 and O
 the O
 C&C O
-servers O
+servers S-IDTY
 are O
 not O
 responding O
@@ -11781,7 +11801,7 @@ load O
 from O
 their O
 C&C O
-servers O
+servers S-IDTY
 by O
 avoiding O
 callbacks O
@@ -12830,7 +12850,7 @@ loader O
 attempts O
 to O
 imitate O
-McAfee S-S-SECTEAM
+McAfee S-SECTEAM
 ’s O
 McVsoCfg B-TOOL
 DLL E-TOOL
@@ -15743,7 +15763,7 @@ and O
 liveupdate01.asus.com S-URL
 ASUS S-IDTY
 update O
-servers O
+servers S-IDTY
 . O
 
 We O
@@ -16106,7 +16126,7 @@ targeted O
 attacks O
 in O
 Southeast B-LOC
-Asia E-LOC S-LOC
+Asia E-LOC
 throughout O
 2017 S-TIME
 and O
@@ -16127,8 +16147,8 @@ least O
 one O
 government B-IDTY
 organization I-IDTY
-in I-IDTY
-Cambodia B-LOC E-IDTY E-LOC
+in O
+Cambodia S-LOC
 from O
 December B-TIME
 2018 E-TIME
@@ -16209,14 +16229,14 @@ of O
 attacks O
 intending O
 to O
-install B-ACT
-Derusbi I-ACT
-or I-ACT
-KHRat I-ACT
-malware I-ACT
- S-MALon I-ACT
- S-MALvictim I-ACT
-systems E-ACT
+install O
+Derusbi S-MAL
+or O
+KHRat S-MAL
+malware O
+on O
+victim O
+systems O
 . O
 
 January B-TIME
@@ -16251,21 +16271,16 @@ DUDELL S-MAL
 : O
 File O
 Type O
-:M B-TOOL
-icrosoft I-TOOL
-Excel I-TOOL
-97 I-TOOL
-– I-TOO B-IDTYL
-2 E-IDTY003 I-TOOL
-Document E-TOOL
+Microsoft B-TOOL
+Excel E-TOOL
+Document O
 . O
 
 DUDELL S-MAL
 : O
 File O
 Name O
-:E B-FILE
-quipment I-FILE
+Equipment B-FILE
 Purchase I-FILE
 List I-FILE
 2018-2020 I-FILE
@@ -16280,13 +16295,13 @@ is O
 a O
 weaponized O
 Microsoft B-TOOL
-Excel B-IDTY I-TOOL E-IDTY
-document E-TOOL
+Excel E-TOOL
+document O
 that O
 contains O
 a O
-malicious B-TOOL
-macro E-TOOL S-TOOL
+malicious O
+macro O
 that O
 runs O
 on O
@@ -16312,7 +16327,7 @@ The B-MAL
 Year I-MAL
 of I-MAL
 The I-MAL
-Phish E-MAL S-ACT
+Phish E-MAL
 SHA-1 S-ENCR
 c829f5f9ff89210c888c1559bb085ec6e65232de S-SHA1
 . O
@@ -16846,10 +16861,10 @@ called O
 it O
 creates O
 a O
-Windows B-TOOL S-OS I-TOOL
-mutex E-TOOL
+Windows S-OS
+mutex O
 named O
-gkdflbmdfk S-TOOL
+gkdflbmdfk O
 . O
 
 This O
@@ -17026,8 +17041,8 @@ Name O
 Derusbi S-MAL
 is O
 a O
-backdoor B-MAL S-MAL I-MAL
-Trojan E-MAL S-MAL
+backdoor B-MAL
+Trojan E-MAL
 believed O
 to O
 be O
@@ -17192,8 +17207,8 @@ also O
 used O
 by O
 the O
-KHRAT S-MAL B-MAL
-Trojan E-MAL S-MAL
+KHRAT B-MAL
+Trojan E-MAL
 listed O
 above O
 in O
@@ -17237,7 +17252,7 @@ a O
 persistence O
 mechanism O
 via O
-Windows B-TOOL S-OS I-TOOL
+Windows B-TOOL
 Management I-TOOL
 Instrumentation E-TOOL
 ( O
@@ -17276,9 +17291,9 @@ technique O
 is O
 described O
 by O
-MITRE S-SECTEAM B-TOOL
-ATT&CK I-TOOL
-IDT1084 E-TOOL
+MITRE S-SECTEAM
+ATT&CK S-SECTEAM
+IDT1084 O
 . O
 
 This O
@@ -17311,7 +17326,7 @@ variant O
 of O
 the O
 KHRAT B-MAL
-Troja S-MALn E-MAL S-MAL
+Trojan E-MAL
 . O
 
 It O
@@ -17337,8 +17352,8 @@ domain O
 used O
 by O
 the O
-KHRAT S-MAL B-MAL
-Trojan E-MAL S-MAL
+KHRAT B-MAL
+Trojan E-MAL
 . O
 
 Rancor S-APT
@@ -17360,7 +17375,7 @@ targeted O
 attacks O
 in O
 Southeast B-LOC
-Asia E-LOC S-LOC
+Asia E-LOC
 and O
 has O
 been O
@@ -17607,7 +17622,7 @@ reported O
 an O
 intensiﬁcation O
 of O
-Gamaredon B-ACT S-APT I-ACT
+Gamaredon B-ACT
 Cyberattacks E-ACT
 against O
 military O
@@ -18821,7 +18836,7 @@ weaponized O
 Ofﬁce S-TOOL
 documents O
 , O
-Ofﬁce S-TOOL B-ACT
+Ofﬁce B-ACT
 template I-ACT
 injection E-ACT
 , O
@@ -18833,7 +18848,7 @@ and O
 some O
 VBA B-TOOL
 macro I-TOOL
-stages S-TOOL E-TOOL
+stages E-TOOL
 that O
 dinamically O
 changes O
@@ -18954,8 +18969,8 @@ victims O
 via O
 malicious O
 Microsoft B-TOOL
-Office B-IDTY I-TOOL E-IDTY
-docume S-TOOLnts E-TOOL
+Office I-TOOL
+documents E-TOOL
 . O
 
 The O
@@ -18965,7 +18980,7 @@ along O
 with O
 the O
 Python B-TOOL
-RAT E-TOOL S-TOOL
+RAT E-TOOL
 , O
 attempts O
 to O
@@ -19089,7 +19104,7 @@ that O
 developed O
 a O
 homemade O
-RAT O
+RAT S-TOOL
 that O
 works O
 in O
@@ -19594,7 +19609,7 @@ identified O
 three O
 malicious O
 Microsoft B-TOOL
-Office B-IDTY I-TOOL E-IDTY
+Office I-TOOL
 documents E-TOOL
 that O
 download O
@@ -21479,14 +21494,14 @@ about O
 Hamas S-LOC
 . O
 
-APA S-IDTY B-FILE
-adopted I-FILE
-resolution I-FILE
-Unlimited I-FILE
-support I-FILE
-for I-FILE
-Palestinian I-FILE
-people.docx E-FILE
+APA O
+adopted O
+resolution O
+Unlimited O
+support O
+for O
+Palestinian O
+people.docx S-FILE
 : O
 
 Describes O
@@ -21586,8 +21601,8 @@ Letter O
 allegedly O
 from O
 the O
-Barcelona B-IDTY B-LOC
-branch E-LOC E-IDTY
+Barcelona B-LOC
+branch E-LOC
 of O
 the O
 
@@ -21818,7 +21833,7 @@ with O
 an O
 embedded O
 downloader B-TOOL
-macro E-TOOL S-TOOL
+macro E-TOOL
 that O
 downloads O
 and O
@@ -21909,7 +21924,7 @@ causes O
 the O
 embedded O
 malicious B-TOOL
-macro E-TOOL S-TOOL
+macro E-TOOL
 code O
 to O
 run O
@@ -22077,7 +22092,7 @@ communicate O
 with O
 the O
 C2 S-TOOL
-servers O
+servers S-IDTY
 and O
 other O
 strings O
@@ -22599,7 +22614,7 @@ research O
 we O
 examined O
 the O
-Pierogi B-ACT S-MAL I-ACT
+Pierogi B-ACT
 campaign E-ACT
 . O
 
@@ -23086,7 +23101,7 @@ operating I-OS
 systems E-OS
 , O
 vulnerable O
-servers O
+servers S-IDTY
 , O
 and O
 internet O
@@ -25610,8 +25625,9 @@ launcher O
 is O
 done O
 through O
-DLL B-TOOL
-side-l S-TOOLoading E-TOOL
+DLL S-TOOL
+side O
+loading O
 . O
 
 When O
@@ -25969,7 +25985,7 @@ of O
 a O
 Microsoft B-TOOL
 .NET I-TOOL
-optimiza S-IDTYtion I-TOOL
+optimization I-TOOL
 Service E-TOOL
 . O
 
@@ -27537,7 +27553,7 @@ control E-TOOL
 ( O
 C2 S-TOOL
 ) O
-servers O
+servers S-IDTY
 , O
 dropper O
 and O
@@ -27683,7 +27699,7 @@ ZxShell S-MAL
 command B-TOOL
 and I-TOOL
 control E-TOOL
-servers O
+servers S-IDTY
 ( O
 C&C S-TOOL
 ) O
@@ -28186,7 +28202,7 @@ own O
 version O
 of O
 the O
-Windows B-TOOL S-OS I-TOOL
+Windows B-TOOL
 SC I-TOOL
 command E-TOOL
 . O
@@ -30172,7 +30188,7 @@ of O
 AV O
 products O
 : O
-Symantec B-TOOL S-IDTY I-TOOL
+Symantec B-TOOL
 Firewall E-TOOL
 Norton S-TOOL
 ESET S-TOOL
@@ -31811,9 +31827,9 @@ more O
 specifically O
 , O
 a O
-SOAP B-TOOL
-WSDL I-TOOL B-VULNAME
-parser I-VULNAME E-TOOL I-VULNAME
+SOAP B-VULNAME
+WSDL I-VULNAME
+parser I-VULNAME
 code I-VULNAME
 injection E-VULNAME
 vulnerability O
@@ -33029,8 +33045,8 @@ drop O
 and O
 run O
 the O
-Dexphot B-MAL S-MAL I-MAL
-installer E-MAL
+Dexphot S-MAL
+installer O
 . O
 
 The O
@@ -33399,7 +33415,7 @@ rundll32.exe S-FILE
 , O
 specifying O
 loader B-TOOL
-DLL E-TOOL S-TOOL
+DLL E-TOOL
 ( O
 urlmon.7z S-FILE
 in O
@@ -33597,7 +33613,7 @@ hollowing E-TOOL
 , O
 the B-TOOL
 loader I-TOOL
-DLL E-TOOL S-TOOL
+DLL E-TOOL
 targets O
 two O
 legitimate O
@@ -33621,7 +33637,7 @@ state O
 
 The B-TOOL
 loader I-TOOL
-DLL E-TOOL S-TOOL
+DLL E-TOOL
 replaces O
 the O
 contents O
@@ -33664,7 +33680,7 @@ Next O
 , O
 the B-TOOL
 loader I-TOOL
-DLL E-TOOL S-TOOL
+DLL E-TOOL
 targets O
 the O
 setup.exe S-FILE
@@ -34162,7 +34178,7 @@ contents O
 of O
 each O
 Loader B-TOOL
-DLL E-TOOL S-TOOL
+DLL E-TOOL
 differs O
 from O
 package O
@@ -35061,7 +35077,7 @@ commercial O
 hosting O
 and O
 self-hosted O
-servers O
+servers S-IDTY
 . O
 
 They O
@@ -37451,7 +37467,7 @@ backdoors O
 and O
 their O
 C2 S-TOOL
-servers O
+servers S-IDTY
 , O
 they O
 might O
@@ -37699,7 +37715,7 @@ logging O
 in O
 to O
 WEBC2 S-MAL
-servers O
+servers S-IDTY
 and O
 manually O
 editing O
@@ -38118,7 +38134,7 @@ connections O
 back O
 to O
 C2 S-TOOL
-servers O
+servers S-IDTY
 in O
 Shanghai S-LOC
 . O
@@ -38284,7 +38300,7 @@ confirmed O
 937 O
 APT1 S-APT
 C2 S-TOOL
-servers O
+servers S-IDTY
 — O
 that O
 is O
@@ -38322,7 +38338,7 @@ thousands O
 , O
 of O
 other O
-servers O
+servers S-IDTY
 ( O
 see O
 the O
@@ -38337,7 +38353,7 @@ programs O
 acting O
 as O
 APT1 S-APT
-servers O
+servers S-IDTY
 have O
 mainly O
 been O
@@ -38371,7 +38387,7 @@ proxying O
 ; O
 and O
 C2 S-TOOL
-servers O
+servers S-IDTY
 associated O
 with O
 various O
@@ -39421,13 +39437,13 @@ make O
 use O
 of O
 compromised O
-servers O
+servers S-IDTY
 as O
 command-and-control S-TOOL
 ( O
 C&C S-TOOL
 ) O
-servers O
+servers S-IDTY
 . O
 
 In O
@@ -39436,7 +39452,7 @@ cases O
 , O
 the O
 compromised O
-servers O
+servers S-IDTY
 are O
 hosted O
 on O
@@ -39472,7 +39488,7 @@ at O
 least O
 60 O
 C&C S-TOOL
-servers O
+servers S-IDTY
 over O
 time O
 . O
@@ -39894,7 +39910,7 @@ usually O
 sent O
 via O
 mail O
-servers O
+servers S-IDTY
 in O
 the O
 United B-LOC
@@ -40016,7 +40032,7 @@ one O
 of O
 its O
 C&C S-TOOL
-servers O
+servers S-IDTY
 . O
 
 Most O
@@ -40030,7 +40046,7 @@ at O
 least O
 three O
 C&C S-TOOL
-servers O
+servers S-IDTY
 hard O
 coded O
 for O
@@ -40364,7 +40380,7 @@ internal O
 network O
 as O
 C&C S-TOOL
-servers O
+servers S-IDTY
 . O
 
 This O
@@ -45674,7 +45690,7 @@ In O
 researchers O
 of O
 Kaspersky B-SECTEAM
-Lab E-S-SECTEAM
+Lab E-SECTEAM
 ’s O
 Global B-SECTEAM
 Research I-SECTEAM
@@ -46103,7 +46119,7 @@ sending O
 the O
 results O
 to O
-C2s O
+C2s S-TOOL
 . O
 
 We O
@@ -46560,8 +46576,8 @@ Google S-IDTY
 services O
 on O
 their O
-C2s O
-servers O
+C2s S-TOOL
+servers S-IDTY
 . O
 
 This O
@@ -46925,7 +46941,8 @@ overlapped O
 several O
 times O
 with O
-Cobalt S-MAL/EmpireMonkey S-MAL
+Cobalt S-MAL
+EmpireMonkey S-MAL
 in O
 terms O
 of O
@@ -47282,7 +47299,7 @@ extracted O
 more O
 than O
 130 O
-C2s O
+C2s S-TOOL
 . O
 
 To O
@@ -47391,7 +47408,7 @@ AveMaria S-MAL
 Basically O
 , O
 two O
-servers O
+servers S-IDTY
 in O
 the O
 same O
@@ -47417,11 +47434,11 @@ is O
 One O
 of O
 the O
-servers O
+servers S-IDTY
 is O
 a O
 Griffon S-MAL
-C2, O
+C2, S-IDTY
 and O
 the O
 other O
@@ -47686,7 +47703,8 @@ of O
 the O
 FIN7 S-APT
 and O
-Carbanak S-APT/CobaltGoblin S-APT
+Carbanak S-APT
+CobaltGoblin S-APT
 cybercrime O
 groups O
 . O
@@ -47810,7 +47828,8 @@ Griffon S-MAL
 JS S-TOOL
 backdoor O
 and O
-Cobalt S-MAL/Meterpreter S-TOOL
+Cobalt S-MAL
+Meterpreter S-TOOL
 , O
 and O
 in O
@@ -47825,7 +47844,9 @@ The O
 second O
 one O
 is O
-CobaltGoblin S-APT/Carbanak S-APT/EmpireMonkey S-APT
+CobaltGoblin S-APT
+Carbanak S-APT
+EmpireMonkey S-APT
 , O
 which O
 uses O
@@ -48009,7 +48030,8 @@ any O
 zero-days S-VULNAME
 . O
 
-FIN7 S-APT/Cobalt S-MAL
+FIN7 S-APT
+Cobalt S-MAL
 phishing E-ACT
 documents O
 may O
@@ -48104,7 +48126,8 @@ nairobiwired.com S-DOM
 k-24tv.com S-DOM
 . O
 
-FIN7 S-APT/GRIFFON S-MAL
+FIN7 S-APT
+GRIFFON S-MAL
 : O
 hpservice-cdn.com S-DOM
 realtek-cdn.com S-DOM
@@ -49436,7 +49459,8 @@ wprgxyeqd79.exe S-FILE
 Generic S-MAL
 : O
 aafa83d5e0619e69e64fcac4626cfb298baac54c7251f479721df1c2eb16bee7 S-SHA2
-Trojan S-MAL/Downloader S-TOOL
+Trojan S-MAL
+Downloader S-TOOL
 ( O
 Executable O
 file O
@@ -49469,7 +49493,8 @@ Self B-TOOL
 Extracting I-TOOL
 Archive E-TOOL
 ( O
-SFX S-TOOL/SFA S-TOOL
+SFX S-TOOL
+SFA S-TOOL
 ) O
 containing O
 four O
@@ -51077,7 +51102,7 @@ to O
 the O
 hard-coded O
 control O
-servers O
+servers S-IDTY
 is O
 disrupted O
 . O
@@ -51288,8 +51313,8 @@ used O
 for O
 communication O
 with O
-command-and-control O
-servers O
+command-and-control S-ACT
+servers S-IDTY
 , O
 which O
 uses O
@@ -51862,8 +51887,11 @@ between O
 IP O
 addresses O
 used O
-by Scarlet B-APT
-Mimic E-APT and Putter B-APT
+by O
+Scarlet B-APT
+Mimic E-APT
+and O
+Putter B-APT
 Panda E-APT
 , O
 it O
@@ -52393,7 +52421,8 @@ Threat B-APT
 Group-0416 E-APT
 . O
 
-APT18 S-APT is
+APT18 S-APT
+is O
 a O
 threat O
 group O
@@ -52482,7 +52511,9 @@ tools E-MAL
 ( O
 RATs S-MAL
 ) O
-, njRAT S-MAL and NanoCore S-MAL
+njRAT S-MAL
+and O
+NanoCore S-MAL
 , O
 as O
 well O
@@ -52494,7 +52525,8 @@ RAT E-MAL
 DroidJack S-MAL
 . O
 
-Honeybee is O
+Honeybee S-ACT
+is O
 a O
 campaign O
 led O
@@ -53202,7 +53234,8 @@ Sunshop B-APT
 Group E-APT
 . O
 
-APT19 S-APT is
+APT19 S-APT
+is O
 a O
 Chinese-based O
 threat O
@@ -53257,8 +53290,12 @@ firms O
 
 Some O
 analysts O
-track APT19 S-APT and Deep B-APT
-Panda E-APT as
+track O
+APT19 S-APT
+and O
+Deep B-APT
+Panda E-APT
+as O
 the O
 same O
 group O
@@ -53309,7 +53346,8 @@ Group-4127 E-APT
 TG-4127 S-APT
 . O
 
-APT28 S-APT is
+APT28 S-APT
+is O
 a O
 threat O
 group O
@@ -54212,7 +54250,8 @@ Anthem S-IDTY
 has O
 been O
 attributed O
-to Deep B-APT
+to O
+Deep B-APT
 Panda E-APT
 . O
 
@@ -54235,7 +54274,8 @@ PinkPanther S-APT
 . O
 
 Deep B-APT
-Panda E-APT also
+Panda E-APT
+also O
 appears O
 to O
 be O
@@ -54259,7 +54299,8 @@ intrusion O
 
 Some O
 analysts O
-track Deep B-APT
+track O
+Deep B-APT
 Panda E-APT
 and O
 APT19 S-APT
@@ -54487,7 +54528,8 @@ relationship O
 with O
 the O
 threat O
-group Moafee S-APT
+group O
+Moafee S-APT
 . O
 
 It O
@@ -54885,9 +54927,9 @@ Interestingly O
 , O
 the O
 C2 S-TOOL
-servers O
+servers S-IDTY
 linking O
-9002 S-MAL
+9002 O
 to O
 Daserf S-MAL
 were O
@@ -54993,7 +55035,7 @@ sample O
 shared O
 different O
 C2 S-TOOL
-servers O
+servers S-IDTY
 with O
 Daserf S-MAL
 . O
@@ -55100,7 +55142,7 @@ often O
 uses O
 compromised O
 web O
-servers O
+servers S-IDTY
 in O
 Japan S-LOC
 and O
@@ -55524,7 +55566,7 @@ HomamDownloader S-MAL
 , O
 sharing O
 some O
-servers O
+servers S-IDTY
 with O
 Daserf S-MAL
 . O
@@ -55927,11 +55969,17 @@ Invader S-MAL
 : O
 57e1d3122e6dc88d9eb2989f081de88a0e6864e767281d509ff58834928895fb S-SHA2
 . O
-9002 S-MAL:933d66b43b3ce9a572ee3127b255b4baf69d6fdd7cb24da609b52ee277baa76e S-SHA2
+9002 O
+: O
+933d66b43b3ce9a572ee3127b255b4baf69d6fdd7cb24da609b52ee277baa76e S-SHA2
 . O
-9002 S-MAL:2bec20540d200758a223a7e8f7b2f98cd4949e106c1907d3f194216208c5b2fe S-SHA2
+9002 O
+: O
+2bec20540d200758a223a7e8f7b2f98cd4949e106c1907d3f194216208c5b2fe S-SHA2
 . O
-9002 S-MAL:055fe8002de293401852310ae76cb730c570f2037c3c832a52a79b70e2cb7831 S-SHA2
+9002 O
+: O
+055fe8002de293401852310ae76cb730c570f2037c3c832a52a79b70e2cb7831 S-SHA2
 . O
 
 Minzen S-MAL
@@ -56704,8 +56752,9 @@ Chafer S-APT
 . O
 
 APT39 S-APT
-is Oan O
-Iranian O
+is O
+an O
+Iranian S-LOC
 cyber O
 espionage O
 group O
@@ -56828,7 +56877,8 @@ this O
 group O
 and O
 Winnti S-APT
-Group use O
+Group O
+use O
 the O
 malware O
 Winnti S-MAL
@@ -57130,7 +57180,8 @@ relationship O
 with O
 the O
 threat O
-group DragonOK S-APT
+group O
+DragonOK S-APT
 . O
 
 SilverTerrier S-APT
@@ -63905,7 +63956,7 @@ hacker O
 tools O
 and O
 DNS S-PROT
-servers O
+servers S-IDTY
 used O
 by O
 other O
@@ -63939,8 +63990,8 @@ Iranian S-LOC
 hacker O
 tools O
 and O
-name B-MAL
-servers E-MAL
+name O
+servers S-IDTY
 bolsters O
 our O
 assessment O
@@ -68028,7 +68079,7 @@ be O
 found O
 on O
 the O
-servers O
+servers S-IDTY
 that O
 were O
 controlling O
@@ -68879,7 +68930,7 @@ which O
 included O
 rented O
 dedicated O
-servers O
+servers S-IDTY
 . O
 
 In O
@@ -70041,7 +70092,7 @@ control O
 ( O
 C2 S-TOOL
 ) O
-servers O
+servers S-IDTY
 that O
 would O
 contain O
@@ -71937,7 +71988,7 @@ command-and-control S-TOOL
 ( O
 CnC S-TOOL
 ) O
-servers O
+servers S-IDTY
 operated O
 by O
 the O
@@ -72054,7 +72105,7 @@ one O
 of O
 22 O
 CnC O
-servers O
+servers S-IDTY
 used O
 at O
 that O
@@ -75743,7 +75794,7 @@ efficient O
 technical O
 choice O
 for O
-HTTP PROT
+HTTP S-PROT
 connection O
 . O
 
@@ -78252,7 +78303,7 @@ control O
 ( O
 C2 S-TOOL
 ) O
-servers O
+servers S-IDTY
 to O
 receive O
 additional O
@@ -78490,8 +78541,8 @@ variants O
 in O
 conjunction O
 with O
-proxy O
-servers O
+proxy B-IDTY
+servers E-IDTY
 to O
 maintain O
 a O
@@ -79423,10 +79474,10 @@ malware O
 talks O
 to O
 the O
-Command O
-and O
-Control O
-Servers O
+Command B-IDTY
+and I-IDTY
+Control I-IDTY
+Servers E-IDTY
 ) O
 which O
 they O
@@ -79630,7 +79681,7 @@ files O
 , O
 and O
 database O
-servers O
+servers S-IDTY
 on O
 compromised O
 target O
@@ -79809,7 +79860,7 @@ networks O
 from O
 compromised O
 staging O
-servers O
+servers S-IDTY
 . O
 
 Symantec S-SECTEAM
@@ -79930,7 +79981,7 @@ services O
 of O
 regional O
 government O
-servers O
+servers S-IDTY
 in O
 Saudi B-LOC
 Arabia E-LOC
@@ -82695,7 +82746,7 @@ downloads O
 secondary O
 payloads O
 from O
-servers O
+servers S-IDTY
 associated O
 with O
 Magic O
@@ -86728,7 +86779,7 @@ domain O
 controllers O
 and O
 security O
-servers O
+servers S-IDTY
 , O
 the O
 threat O
@@ -87389,7 +87440,7 @@ Control O
 ( O
 C2 S-TOOL
 ) O
-servers O
+servers S-IDTY
 – O
 all O
 operated O
@@ -87417,7 +87468,7 @@ to O
 proxy O
 their O
 C2 S-TOOL
-servers O
+servers S-IDTY
 , O
 which O
 are O
@@ -91063,7 +91114,7 @@ China S-LOC
 have O
 leveraged O
 C&C S-TOOL
-servers O
+servers S-IDTY
 on O
 purchased O
 hosted O
@@ -91074,7 +91125,7 @@ United B-LOC
 States E-LOC
 and O
 compromised O
-servers O
+servers S-IDTY
 in O
 the O
 Netherlands S-LOC
@@ -91126,7 +91177,7 @@ China S-LOC
 have O
 leveraged O
 C&C S-TOOL
-servers O
+servers S-IDTY
 on O
 purchased O
 hosted O
@@ -91137,7 +91188,7 @@ United B-LOC
 States E-LOC
 and O
 compromised O
-servers O
+servers S-IDTY
 in O
 the O
 Netherlands S-LOC
@@ -96653,8 +96704,8 @@ networks O
 communicated O
 with O
 Taidoor B-MAL
-C&C I-MAL
-servers E-MAL
+C&C E-MAL
+servers S-IDTY
 . O
 
 The O
@@ -96713,7 +96764,7 @@ IP S-MAL
 addresses O
 as O
 C&C S-TOOL
-servers O
+servers S-IDTY
 and O
 email S-TOOL
 addresses O
@@ -98353,7 +98404,7 @@ to O
 compromise O
 Microsoft S-IDTY
 Exchange O
-servers O
+servers S-IDTY
 using O
 a O
 custom B-MAL
@@ -99008,7 +99059,7 @@ backdoor O
 on O
 Microsoft S-IDTY
 Exchange O
-servers O
+servers S-IDTY
 , O
 which O
 requires O
@@ -99030,8 +99081,8 @@ capable O
 of O
 using O
 a O
-C2 B-ACT
-infrastructure E-ACT
+C2 B-IDTY
+infrastructure E-IDTY
 that O
 spans O
 multiple O
@@ -99482,7 +99533,7 @@ web I-MAL
 shell E-MAL
 to O
 Exchange O
-servers O
+servers S-IDTY
 , O
 disguising O
 it O
@@ -99504,7 +99555,7 @@ shells E-MAL
 on O
 externally O
 accessible O
-servers O
+servers S-IDTY
 , O
 sometimes O
 behind O
@@ -99610,7 +99661,7 @@ identify O
 other O
 externally O
 accessible O
-servers O
+servers S-IDTY
 and O
 deploy O
 ChinaChopper B-ACT
@@ -101308,8 +101359,8 @@ domain O
 controllers O
 and O
 Exchange O
-e-mail B-ACT
-servers E-ACT
+e-mail S-TOOL
+servers S-IDTY
 , O
 targeting O
 user O
@@ -102061,7 +102112,7 @@ document O
 attached O
 to O
 this O
-e-mail B-VULID
+e-mail S-TOOL
 exploits S-VULNAME
 CVE-2012-0158 S-VULID
 . O
@@ -102241,7 +102292,7 @@ documents S-FILE
 attached O
 to O
 spear-phishing S-ACT
-e-mails E-ACT
+e-mails S-TOOL
 used O
 in O
 both O
@@ -107382,7 +107433,7 @@ Barium S-APT
 packages O
 the O
 phishing B-ACT
-e-mail E-ACT
+e-mail S-TOOL
 in O
 a O
 ACT O
@@ -108535,7 +108586,7 @@ and O
 most O
 of O
 their O
-C2s O
+C2s S-TOOL
 are O
 located O
 in O
@@ -110613,7 +110664,7 @@ discovered O
 relies O
 on O
 spear-phishing S-ACT
-e-mails E-ACT
+e-mails S-TOOL
 with O
 links O
 to O
@@ -117377,7 +117428,7 @@ often O
 delivered O
 by O
 spear-phishing S-ACT
-e-mails E-ACT
+e-mails S-TOOL
 . O
 
 This O
@@ -120445,7 +120496,7 @@ and I-MAL
 control I-MAL
 servers E-MAL
 ( O
-C2s O
+C2s S-TOOL
 ) O
 for O
 each O
@@ -128184,7 +128235,8 @@ to O
 communicate O
 with O
 its O
-C2. O
+C2 S-TOOL
+. O
 This O
 Bisonal S-FILE
 variant O
@@ -149567,7 +149619,7 @@ an O
 exploit S-VULNAME
 for O
 the O
-CVE-2017-11882 B-VULID
+CVE-2017-11882 S-VULID
 vulnerability S-VULNAME
 . O
 
@@ -153718,7 +153770,7 @@ FIN7 S-APT
 on O
 its O
 GRIFFON O
-C2s O
+C2s S-TOOL
 before O
 January B-TIME
 2018 E-TIME
@@ -156689,7 +156741,7 @@ the O
 use O
 of O
 any O
-0day B-VULID
+0day S-VULID
 exploits S-VULNAME
 . O
 We O
@@ -162014,7 +162066,7 @@ documents S-FILE
 attached O
 to O
 spear-phishing S-ACT
-e-mails E-ACT
+e-mails S-TOOL
 used O
 in O
 both O
@@ -162546,7 +162598,7 @@ discovered O
 relies O
 on O
 spear-phishing S-ACT
-e-mails E-ACT
+e-mails S-TOOL
 with O
 links O
 to O
@@ -163806,7 +163858,8 @@ to O
 communicate O
 with O
 its O
-C2. O
+C2 S-TOOL
+. O
 This O
 Bisonal S-FILE
 variant O
@@ -182364,7 +182417,7 @@ document O
 attached O
 to O
 this O
-e-mail B-VULID
+e-mail S-TOOL
 exploits S-VULNAME
 CVE-2012-0158 S-VULID
 . O
@@ -184598,7 +184651,7 @@ an O
 exploit S-VULNAME
 for O
 the O
-CVE-2017-11882 B-VULID
+CVE-2017-11882 S-VULID
 vulnerability S-VULNAME
 . O
 
@@ -186010,9 +186063,9 @@ OSX_DOK.C S-MAL
 is O
 designed O
 for O
-MAC S-OS B-TOOL
-OS I-TOOL
-X E-TOOL
+MAC B-OS
+OS I-OS
+X E-OS
 , O
 which O
 is O

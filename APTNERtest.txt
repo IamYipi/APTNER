@@ -4845,7 +4845,8 @@ delivery O
 documents O
 that O
 installed O
-SofacyCarberp S-MAL/Seduploader S-MAL
+SofacyCarberp S-MAL
+Seduploader S-MAL
 payloads O
 , O
 as O
@@ -13189,7 +13190,8 @@ at O
 gathering O
 information O
 on O
-Georgia S-LOC-NATO S-IDTY
+Georgia S-LOC
+NATO S-IDTY
 relations O
 . O
 
@@ -17661,7 +17663,7 @@ designed O
 for O
 use O
 in O
-DoS S-TOOL B-ACT
+DoS B-ACT
 attacks E-ACT
 and O
 the O
@@ -25138,7 +25140,7 @@ VPN S-TOOL
 ) O
 or O
 other O
-remote O
+remote S-TOOL
 access O
 solutions O
 . O
@@ -25318,7 +25320,7 @@ leveraging O
 the O
 company O
 's O
-remote O
+remote S-TOOL
 access O
 infrastructure O
 , O
@@ -25482,7 +25484,7 @@ for O
 executing O
 commands O
 on O
-remote O
+remote S-TOOL
 systems O
 , O
 was O
@@ -25831,7 +25833,7 @@ They O
 will O
 leverage O
 legitimate O
-remote O
+remote S-TOOL
 access O
 solutions O
 for O
@@ -25865,8 +25867,8 @@ two-factor O
 authentication O
 for O
 all O
-remote O
-access O
+remote B-TOOL
+access E-TOOL
 solutions O
 and O
 consider O
@@ -26107,7 +26109,8 @@ malware O
 and O
 secondary O
 payloads O
-PCrat S-VULNAME/Gh0st S-VULNAME
+PCrat B-MAL
+Gh0st E-MAL
 . O
 
 In O
@@ -26580,7 +26583,8 @@ well O
 as O
 an O
 additional O
-PCRat S-VULNAME/Gh0st S-VULNAME
+PCRat B-MAL
+Gh0st E-MAL
 Trojan S-MAL
 which O
 communicated O
@@ -26591,7 +26595,8 @@ C&C S-TOOL
 server O
 . O
 
-PCRat S-VULNAME/Gh0st S-VULNAME
+PCRat B-MAL
+Gh0st E-MAL
 is O
 a O
 payload O
@@ -27853,7 +27858,8 @@ is O
 associated O
 with O
 the O
-Korplug S-MAL/Plug-x S-MAL
+Korplug S-MAL
+Plug-x S-MAL
 malware O
 and O
 is O
@@ -29896,7 +29902,8 @@ Unknown O
 July B-TIME
 20 I-TIME
 , I-TIME
-2015 E-TIME.usv0503.iqservs-jp.com S-DOM
+2015 E-TIME
+usv0503.iqservs-jp.com S-DOM
 Domain@quicca.com S-EMAIL
 133.242.134.121 S-IP
 August B-TIME
@@ -31362,8 +31369,7 @@ publicly O
 known O
 CVE-2010-0232 S-VULID
 or O
-CVE-2010- B-VULID
-4398 E-VULID
+CVE-2010-4398 S-VULID
 privilege O
 escalation O
 vulnerabilities O
@@ -31407,8 +31413,7 @@ that O
 the O
 exploit O
 for O
-CVE- B-VULID
-2010-4398 E-VULID
+CVE-2010-4398 S-VULID
 was O
 also O
 based O
@@ -31627,8 +31632,7 @@ variants O
 that O
 exploit O
 the O
-CVE-2010- B-VULID
-0232 E-VULID
+CVE-2010-0232 S-VULID
 privilege O
 escalation O
 vulnerability O
@@ -36690,7 +36694,8 @@ preparing O
 to O
 deploy O
 the O
-TRITON S-MAL/TRISIS S-MAL
+TRITON S-MAL
+TRISIS S-MAL
 malware O
 framework O
 in O
@@ -36911,7 +36916,8 @@ on O
 target O
 ( O
 deploying O
-TRITON S-MAL/TRISIS S-MAL
+TRITON S-MAL
+TRISIS S-MAL
 ) O
 avoids O
 the O
@@ -37031,7 +37037,8 @@ victims O
 we O
 began O
 tracking O
-TRITON S-MAL/TRISIS S-MAL
+TRITON S-MAL
+TRISIS S-MAL
 and O
 immediate O
 enabling O
@@ -37064,7 +37071,8 @@ discussion O
 with O
 the O
 initial O
-TRITON S-MAL/TRISIS S-MAL
+TRITON S-MAL
+TRISIS S-MAL
 responders O
 and O
 subsequent O
@@ -37126,7 +37134,8 @@ deployment O
 and O
 execution O
 of O
-TRITON S-MAL/TRISIS S-MAL
+TRITON S-MAL
+TRISIS S-MAL
 – O
 yet O
 dramatically O
@@ -37637,7 +37646,8 @@ matching O
 TTPs S-PROT
 from O
 the O
-TRITON S-MAL/TRISIS S-MAL
+TRITON S-MAL
+TRISIS S-MAL
 event O
 , O
 these O
@@ -38459,8 +38469,8 @@ groups O
 PlugX S-MAL
 — O
 A O
-remote O
-access O
+remote B-TOOL
+access E-TOOL
 tool O
 notable O
 for O
@@ -40047,7 +40057,7 @@ for O
 executing O
 commands O
 on O
-remote O
+remote S-TOOL
 systems O
 . O
 
@@ -40061,8 +40071,8 @@ the O
 threat O
 actors O
 install O
-remote O
-access O
+remote B-TOOL
+access E-TOOL
 tools O
 on O
 additional O
@@ -40322,8 +40332,8 @@ adversaries O
 search O
 google.co.jp S-DOM
 for O
-remote O
-access O
+remote B-TOOL
+access E-TOOL
 solutions O
 . O
 
